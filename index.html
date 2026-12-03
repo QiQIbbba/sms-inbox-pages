@@ -193,3 +193,9 @@ body{max-width:none!important;margin:0!important;padding:0!important;background:
 <style>#messages .sms-admin-page .admin-pane[hidden]{display:none!important}</style>
 
 <script>(()=>{const badge=document.querySelector("#account-badge"),nu=document.querySelector(".sms-nav[data-page='users']"),nd=document.querySelector(".sms-nav[data-page='devices']"),refresh=document.querySelector("#refresh"),status=document.querySelector("
+
+<style>
+/* Keep the real retry/error screen visible when the authenticated API request fails. */
+html.has-auth #messages[style*="display: none"]{display:none!important}
+html.has-auth #loading[style*="display: none"]{display:none!important}
+</style>
