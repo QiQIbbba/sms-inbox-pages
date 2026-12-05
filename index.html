@@ -517,3 +517,49 @@ html.has-auth #messages>*:not(#dashboard-root){display:none!important}
   .client-device-table col:nth-child(4){width:150px!important}
 }
 </style>
+<style id="mobile-layout-fix-followup-20261205">
+@media(max-width:760px){
+  /* Prevent the first grid row (navigation) from stretching and creating a blank band. */
+  .dashboard-root{grid-template-rows:auto auto;align-content:start}
+  .dashboard-root>.dashboard-sidebar{align-self:start}
+  .dashboard-main{align-self:start}
+  /* Make each SMS readable without horizontal scrolling on a phone. */
+  #dashboard-inbox .dashboard-table-wrap{overflow-x:hidden}
+  #dashboard-inbox .dashboard-table{display:block;width:100%;min-width:0;table-layout:auto}
+  #dashboard-inbox .dashboard-table colgroup,
+  #dashboard-inbox .dashboard-table thead{display:none}
+  #dashboard-inbox .dashboard-table tbody{display:block;width:100%}
+  #dashboard-inbox .dashboard-table tbody tr.message-row{
+    display:grid;grid-template-columns:minmax(0,1fr) auto;gap:5px 8px;
+    height:auto;min-width:0;padding:10px 12px;border-bottom:1px solid #e7edf4;
+  }
+  #dashboard-inbox .dashboard-table tbody tr.message-row td{
+    display:block;width:auto;min-width:0;padding:0;border:0;font-size:12px;
+  }
+  #dashboard-inbox .dashboard-table tbody tr.message-row .dashboard-time{
+    grid-column:1;grid-row:1;align-self:center;font-size:12px;font-weight:650;
+  }
+  #dashboard-inbox .dashboard-table tbody tr.message-row .dashboard-code{
+    grid-column:2;grid-row:1;justify-self:end;text-align:right;
+  }
+  #dashboard-inbox .dashboard-table tbody tr.message-row .dashboard-device{
+    grid-column:1/-1;grid-row:2;width:auto;font-size:12px;line-height:1.4;
+  }
+  #dashboard-inbox .dashboard-table tbody tr.message-row .dashboard-summary{
+    grid-column:1/-1;grid-row:3;white-space:normal;overflow:hidden;
+    display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;
+    line-height:1.45;text-overflow:clip;
+  }
+  #dashboard-inbox .dashboard-table tbody tr.dashboard-detail{display:block;padding:0 12px 10px;background:#fbfcfe}
+  #dashboard-inbox .dashboard-table tbody tr.dashboard-detail[hidden]{display:none!important}
+  #dashboard-inbox .dashboard-table tbody tr.dashboard-detail td{
+    display:block;width:100%;padding:8px 0 0;border:0;white-space:pre-wrap;overflow-wrap:anywhere;
+  }
+  #dashboard-inbox .dashboard-table tbody tr:not(.message-row):not(.dashboard-detail){display:block}
+  #dashboard-inbox .dashboard-empty{display:block;width:100%;padding:18px!important}
+  .dashboard-filters{grid-template-rows:auto auto auto}
+  .dashboard-result-count{grid-column:1/-1;grid-row:2}
+  .dashboard-code-filter:not(.dashboard-recent-filter){grid-column:1;grid-row:3;justify-self:start}
+  .dashboard-code-filter.dashboard-recent-filter{grid-column:2;grid-row:3;justify-self:end}
+}
+</style>
