@@ -54,6 +54,99 @@ html:not(.has-auth) h1{width:min(340px,calc(100vw - 32px));margin-left:auto;marg
 #login button[type=submit]{width:100%}
 
 .admin-device-bulk{display:grid;grid-template-columns:auto minmax(150px,1fr) auto auto;gap:8px;align-items:center;margin:0 0 12px}.admin-device-bulk label{display:flex;align-items:center;gap:6px;margin:0;white-space:nowrap}.admin-device-bulk label input{width:16px;height:16px}.admin-device-bulk input[type=text]{padding:8px 9px;font-size:12px}.admin-device-bulk button,.device-row-actions button{padding:7px 9px;font-size:12px;white-space:nowrap}.admin-device-selected,.device-auto-name{color:var(--muted);font-size:11px;white-space:nowrap}.device-auto-name{margin-top:4px}.admin-table td>input[type=text]{padding:8px 9px;font-size:12px;min-width:120px}.device-row-actions{display:flex;gap:6px;white-space:nowrap}.admin-table td:nth-child(3){white-space:nowrap;font-variant-numeric:tabular-nums}@media(max-width:700px){.admin-device-bulk{grid-template-columns:auto minmax(120px,1fr) auto}.admin-device-selected{grid-column:1/-1}.device-row-actions{flex-direction:column}.admin-table{min-width:760px}}
+</style><style id="mobile-layout-fix-20261205">
+/* Phone layout: keep the document within the viewport; allow only tables to scroll horizontally. */
+@media(max-width:760px){
+  html.has-auth,html.has-auth body{width:100%;max-width:100%;overflow-x:hidden}
+  html.has-auth #messages{width:100%;max-width:100%;min-width:0;overflow-x:hidden}
+  .dashboard-root{width:100%;min-width:0;max-width:100%;grid-template-columns:minmax(0,1fr);grid-template-areas:"sidebar" "main";overflow-x:clip}
+  .dashboard-root>.dashboard-sidebar{width:100%;min-width:0;max-width:100%;height:auto!important;position:sticky!important;top:0;overflow:hidden;padding:8px 10px!important}
+  .dashboard-nav{display:flex;flex-wrap:nowrap;gap:6px;min-width:0;max-width:100%;overflow-x:auto;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+  .dashboard-nav::-webkit-scrollbar{display:none}
+  .dashboard-nav button{flex:0 0 auto;width:auto;min-width:max-content;white-space:nowrap;padding:9px 11px;font-size:12px}
+  .dashboard-main{width:100%;min-width:0;max-width:100%;padding:0 10px 16px}
+  .dashboard-header{width:100%;min-width:0;min-height:54px;height:auto;gap:7px;margin-bottom:10px}
+  .dashboard-header h1{min-width:0;font-size:18px}
+  .dashboard-header-actions{min-width:0;gap:6px;flex-wrap:nowrap}
+  .dashboard-header-actions .dashboard-logout{padding:8px 10px;white-space:nowrap}
+  .dashboard-header-actions #refresh-status{max-width:36vw;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:10px}
+  .dashboard-stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin-bottom:9px}
+  .dashboard-stat{min-width:0;padding:9px 10px}
+  .dashboard-stat-value{font-size:19px}
+  .dashboard-filters{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:7px;padding:9px}
+  .dashboard-filters select,.dashboard-filters input{width:100%;min-width:0;max-width:100%;flex:none;height:38px;padding:7px 8px;font-size:12px}
+  .dashboard-filters select{grid-column:1;grid-row:1}
+  .dashboard-filters input{grid-column:2;grid-row:1}
+  .dashboard-result-count{grid-column:1;grid-row:2;min-width:0;white-space:normal}
+  .dashboard-code-filter{grid-column:2;grid-row:2;justify-self:end;margin:0;gap:6px;font-size:11px}
+  .dashboard-switch{flex:none;width:38px;height:22px}
+  .dashboard-switch::after{width:16px;height:16px}
+  .dashboard-code-filter input:checked+.dashboard-switch::after{transform:translateX(16px)}
+  .dashboard-table-card{width:100%;min-width:0;max-width:100%}
+  .dashboard-table-wrap{width:100%;min-width:0;max-width:100%;overflow-x:auto;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch;touch-action:pan-x pan-y}
+  .dashboard-table{width:max-content;min-width:590px;table-layout:fixed}
+  .dashboard-table col:nth-child(1){width:112px!important}
+  .dashboard-table col:nth-child(2){width:118px!important}
+  .dashboard-table col:nth-child(3){width:232px!important}
+  .dashboard-table col:nth-child(4){width:128px!important}
+  .dashboard-table th,.dashboard-table td{padding:9px 8px;font-size:12px}
+  .dashboard-device{overflow-wrap:anywhere}
+  .dashboard-device-phone{white-space:nowrap;font-size:10px}
+  .dashboard-code{white-space:nowrap}
+  .dashboard-code-value{font-size:13px}
+  .dashboard-copy{margin-left:4px;padding:5px 6px;font-size:10px}
+  .dashboard-detail td{white-space:pre-wrap;overflow-wrap:anywhere}
+  .dashboard-pagination{gap:6px;padding:8px}
+  .dashboard-pagination button{padding:6px 8px}
+  .dashboard-pagination span{min-width:58px}
+  .client-devices-card{width:100%;max-width:100%;min-width:0}
+  .client-devices-head{padding:12px;font-size:14px}
+  .client-device-table{width:max-content;min-width:500px}
+  .client-device-table col:nth-child(1){width:120px!important}
+  .client-device-table col:nth-child(2){width:180px!important}
+  .client-device-table col:nth-child(3){width:190px!important}
+  .client-device-table td{font-size:12px;padding:9px 8px}
+  .dashboard-admin #admin-panel,.dashboard-admin #admin-panel .admin-shell,.dashboard-admin #admin-panel .admin-content,.dashboard-admin #admin-panel .admin-grid{width:100%;min-width:0;max-width:100%}
+  .dashboard-admin #admin-panel .admin-grid>div{width:100%;min-width:0;max-width:100%;overflow-x:auto;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch}
+  .dashboard-admin #admin-panel .admin-form{grid-template-columns:minmax(0,1fr);gap:8px;padding:10px}
+  .dashboard-admin #admin-panel .admin-form .admin-message{grid-column:1}
+  .dashboard-admin #admin-panel .admin-table{width:max-content;min-width:560px}
+  .dashboard-admin #admin-panel .device-admin-table{min-width:700px}
+  .dashboard-admin #admin-panel .admin-table th,.dashboard-admin #admin-panel .admin-table td{padding:8px 7px;font-size:11px}
+  .dashboard-admin #admin-panel .user-actions{flex-wrap:nowrap;gap:4px}
+  .dashboard-admin #admin-panel .user-actions button{padding:6px 5px;font-size:10px}
+  .dashboard-admin #admin-panel .device-bulk-bar{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:7px}
+  .dashboard-admin #admin-panel .device-bulk-bar select{width:100%;min-width:0}
+  .dashboard-admin #admin-panel .device-bulk-count{grid-column:1/-1;margin:0}
+  .dashboard-admin #admin-panel .device-allocation-cell{min-width:220px}
+  .dashboard-admin #admin-panel .device-allocation-controls{gap:5px}
+  .dashboard-admin #admin-panel .device-allocation-controls select{flex-basis:125px;width:125px;min-width:125px}
+  .dashboard-admin #admin-panel .device-allocation-controls button{min-width:58px;padding:7px 8px}
+  .password-card{width:100%;max-width:100%;padding:14px}
+  .password-form{grid-template-columns:minmax(0,1fr);gap:8px}
+}
+@media(max-width:420px){
+  .dashboard-main{padding-right:8px;padding-left:8px}
+  .dashboard-header h1{font-size:16px}
+  .dashboard-header-actions{gap:4px}
+  .dashboard-header-actions #refresh-status{display:none}
+  .dashboard-refresh{width:34px;height:34px}
+  .dashboard-header-actions .dashboard-logout{padding:7px 8px;font-size:12px}
+  .dashboard-nav button{padding:8px 9px;font-size:11px}
+  .dashboard-stat{padding:8px}
+  .dashboard-stat-label{font-size:10px}
+  .dashboard-stat-value{font-size:17px}
+  .dashboard-filters{grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:6px;padding:8px}
+  .dashboard-table{min-width:560px}
+  .dashboard-table col:nth-child(1){width:104px!important}
+  .dashboard-table col:nth-child(2){width:112px!important}
+  .dashboard-table col:nth-child(3){width:218px!important}
+  .dashboard-table col:nth-child(4){width:126px!important}
+  .client-device-table{min-width:470px}
+  .client-device-table col:nth-child(1){width:112px!important}
+  .client-device-table col:nth-child(2){width:170px!important}
+  .client-device-table col:nth-child(3){width:188px!important}
+}
 </style></head>
 <body><h1>短信收件箱</h1><section id="loading" class="card"><p id="load-status" class="muted">正在恢复收件箱…</p><button id="retry-load" type="button">重试</button></section><section id="login" class="card"><p>请使用后台账号登录</p><form id="login-form"><label for="username">账号</label><input id="username" autocomplete="username" required><label for="password">密码</label><input id="password" type="password" autocomplete="current-password" required><label for="captcha-answer">验证码（请按题目计算）<span id="captcha-question" class="muted">填写账号后获取</span></label><div class="captcha-row"><input id="captcha-answer" inputmode="numeric" autocomplete="off" required><button id="captcha-refresh" class="secondary" type="button">换一题</button></div><button type="submit">登录</button><span id="status" role="status" aria-live="polite"></span></form></section>
 <section id="messages"><div class="toolbar"><button id="admin-open" class="secondary" type="button" style="display:none">用户与设备</button><button id="refresh" type="button">刷新</button><button id="logout" class="secondary" type="button">退出</button><span id="account-badge" class="muted"></span><p id="refresh-status" class="muted" aria-live="polite"></p></div><div id="admin-backdrop" class="admin-backdrop"></div><aside id="admin-panel" class="card admin-panel admin-drawer" aria-hidden="true" inert><div class="admin-drawer-head"><h2>用户与设备管理</h2><button id="admin-close" class="secondary" type="button">关闭</button></div><div class="device-head"><span></span><button id="admin-reload" class="secondary" type="button">刷新管理数据</button></div><p class="muted">新增账号后，把账号和密码交给对应使用者；只有设备名称可手动修改；手机号、最近短信、到期时间及划拨信息仍按原流程自动更新。</p><form id="user-form" class="admin-form"><label>登录账号<input id="new-username" autocomplete="off" required minlength="3" maxlength="32" pattern="[A-Za-z0-9_.-]+"></label><label>显示名称<input id="new-display-name" autocomplete="off" maxlength="80"></label><label>初始密码（至少6位）<input id="new-password" type="password" autocomplete="new-password" required minlength="6" maxlength="128"></label><button type="submit">创建用户</button><span id="user-form-status" class="admin-message" role="status"></span></form><div class="admin-grid"><div><h3>用户账号</h3><div id="admin-users"></div></div><div><h3>设备划拨</h3><div id="admin-devices"></div></div></div></aside><div class="workspace"><aside class="card devices" aria-label="在线设备管理"><div class="device-head"><h2>在线设备管理</h2><span class="device-count" id="device-count">0 台</span></div><p class="muted device-note">按最近转发时间估算：24 小时内有短信为在线；这是活跃状态，不是实时心跳。</p><div id="device-list"></div></aside><main class="feed"><div class="feed-head"><h2>短信</h2><span id="count" class="muted"></span></div><div id="list"></div></main></div></section>
